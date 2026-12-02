@@ -2,7 +2,7 @@ using Chartboost.Editor;
 using Chartboost.Mediation.GoogleBidding;
 using NUnit.Framework;
 
-namespace Chartboost.Tests.Editor
+namespace Chartboost.Mediation.GoogleBidding.Tests.Editor
 {
     internal class VersionValidator
     {
