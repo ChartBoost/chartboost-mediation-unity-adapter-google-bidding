@@ -13,7 +13,7 @@ namespace Chartboost.Mediation.GoogleBidding
         /// <summary>
         /// The partner adapter Unity version.
         /// </summary>
-        public const string AdapterUnityVersion = "5.4.16";
+        public const string AdapterUnityVersion = "5.4.17";
         
         /// <inheritdoc cref="IPartnerAdapterConfiguration.AdapterNativeVersion"/>
         public static string AdapterNativeVersion => Instance.AdapterNativeVersion;

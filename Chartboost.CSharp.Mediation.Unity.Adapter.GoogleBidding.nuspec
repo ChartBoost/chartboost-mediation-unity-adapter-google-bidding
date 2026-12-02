@@ -2,7 +2,7 @@
 <package>
   <metadata>
     <id>Chartboost.CSharp.Mediation.Unity.Adapter.GoogleBidding</id>
-    <version>5.4.16</version>
+    <version>5.4.17</version>
     <title>Chartboost Mediation Adapter - Google Bidding</title>
     <description>The Chartboost Mediation Unity SDK Adapter for Google Bidding.</description>
     <authors>Chartboost</authors>
@@ -16,7 +16,7 @@
     <dependencies>
       <dependency id="Chartboost.CSharp.Mediation.Unity" version="5.0.0" />
       <dependency id="Chartboost.CSharp.Threading.Unity" version="1.0.1" />
-      <dependency id="Chartboost.CSharp.Utilities.Unity" version="1.0.1" />
+      <dependency id="Chartboost.CSharp.Utilities.Unity" version="2.0.0" />
       <dependency id="Chartboost.CSharp.Logging.Unity" version="1.0.0" />
       <dependency id="Chartboost.CSharp.Utilities.Google.Unity" version="1.0.0" />
     </dependencies>
