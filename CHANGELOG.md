@@ -1,6 +1,11 @@
 # Changelog
 All notable changes to this project will be documented in this file using the standards as defined at [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0).
 
+### Version 5.4.18 *(2026-11-20)*
+This version of the Google Bidding Adapter supports the following native SDK dependencies:
+  * Android: `com.chartboost:chartboost-mediation-adapter-google-bidding:5.25.5.+`
+  * iOS: `ChartboostMediationAdapterGoogleBidding: ~> 5.13.13.0`
+
 ### Version 5.4.17 *(2026-11-09)*
 This version of the Google Bidding Adapter supports the following native SDK dependencies:
   * Android: `com.chartboost:chartboost-mediation-adapter-google-bidding:5.25.5.+`
